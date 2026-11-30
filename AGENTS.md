@@ -29,3 +29,13 @@ personal files. More specific project rules take precedence.
 
 Preserve immutable sample files and their content hashes. Changes to genetic
 data, marker/sample order, or metadata require explicit validation and review.
+
+## Release discipline
+
+When preparing a release, minimize changes to already tested and reviewed code.
+Defer optional optimizations, refactoring, and cleanup until after release
+unless explicitly approved.
+
+Independently review necessary code changes for regressions, preserve backward
+compatibility, and add tests that fail before the fix and pass afterward. The
+goal of release preparation is to reduce risk, not expand scope.
